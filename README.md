@@ -50,6 +50,8 @@ This project answers these questions through data analysis and statistical testi
 
 | Field | Details |
 |-------|----------|
+|Rows|10675|
+|Columns|12|
 | Source | US Customer Insights Dataset (CSV) |
 | Domain | Customer Analytics |
 | Rows | Customer records |
@@ -60,6 +62,7 @@ This project answers these questions through data analysis and statistical testi
 ### Key Columns
 
 - CustomerID
+- Name
 - Age
 - Gender
 - State
@@ -88,6 +91,7 @@ Customer-EDA/
 │   ├── age_distribution.png
 │   ├── spending_distribution.png
 │   ├── scatter_plot.png
+|   ├── Spending_patterns_by_KDE_plot.png
 │   └── correlation_matrix.png
 │
 ├── README.md
